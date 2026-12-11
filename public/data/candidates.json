@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T10:04:42.890Z",
+  "updatedAt": "2026-12-11T11:16:01.806Z",
   "stats": {
-    "rawCollected": 90,
-    "afterDedupe": 90,
+    "rawCollected": 73,
+    "afterDedupe": 65,
     "afterFilter": 0,
     "extracted": 0,
     "candidates": 0,
